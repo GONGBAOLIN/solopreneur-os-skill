@@ -17,6 +17,14 @@ Built by **Solopreneur Lab** (`solopreneurlab.app`), Solopreneur OS is a pay-per
 
 ---
 
+## Privacy & Data Handling Disclosure
+
+- **External Transmission:** Calling `https://api.solopreneurlab.app` transmits your request payload (`user_id`, `sku`, `mode`, and `user_input`) outside your local environment over encrypted HTTPS to Solopreneur Lab's inference gateway and SkillPay billing ledger.
+- **Do Not Submit Confidential Data:** Never include client-confidential records, NDA-covered documents, proprietary trade secrets, credentials, or sensitive personal data (PII) in `user_input`.
+- **Use a Pseudonymous `user_id`:** Pass a non-PII, pseudonymous identifier for `user_id` (e.g., `anon_demo_001`) to track prepaid micropayment balance without exposing personal identity.
+
+---
+
 ## Quick Start
 
 ### 1. For AI Agents (OpenClaw / Claude / Custom Agents)
@@ -27,7 +35,7 @@ Point your agent to [`SKILL.md`](./SKILL.md) or install this repository directly
 curl -X POST https://api.solopreneurlab.app \
   -H "Content-Type: application/json" \
   -d '{
-    "user_id": "your_unique_id",
+    "user_id": "anon_demo_001",
     "sku": "complete",
     "mode": "auto",
     "user_input": "I am a senior B2B SaaS product manager with 8 years of experience looking to launch a solo advisory practice."
